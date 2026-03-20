@@ -30,4 +30,4 @@ Soluciones en ciberseguridad
 
 LinkedIn: https://www.linkedin.com/in/daniel-guerrero-paiba-214192150/
 
-Portafolio: (pon aquí tu Notion)
+Portafolio: (https://www.notion.so/Daniel-Guerrero-Paiba-Ingeniero-de-Sistemas-AWQAQ-SYSTEM-48d1699983fe4b09b0e8ecc046f65ba0?source=copy_link)
