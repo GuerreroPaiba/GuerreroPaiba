@@ -1,16 +1,33 @@
-## Hi there 👋
+👨‍💻 Daniel Guerrero Paiba
 
-<!--
-**GuerreroPaiba/GuerreroPaiba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero de Sistemas | Fundador de AWQAQ SYSTEM
 
-Here are some ideas to get you started:
+Desarrollo soluciones tecnológicas enfocadas en optimizar procesos empresariales, incluyendo aplicaciones web, sistemas personalizados y herramientas digitales seguras.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Sobre mí
+
+💻 Desarrollo web (HTML, CSS, JavaScript)
+
+🔐 Enfoque en ciberseguridad
+
+⚙️ Soporte TI e infraestructura
+
+📊 Optimización de procesos mediante tecnología
+
+🏢 AWQAQ SYSTEM
+
+Empresa orientada al desarrollo de software:
+
+Aplicaciones web
+
+Aplicaciones móviles
+
+Sistemas a medida
+
+Soluciones en ciberseguridad
+
+📫 Contacto
+
+LinkedIn: https://www.linkedin.com/in/daniel-guerrero-paiba-214192150/
+
+Portafolio: (pon aquí tu Notion)
